@@ -60,7 +60,6 @@ st.markdown("""
         color: white;
         padding: 0.5rem 1rem;
         border-radius: 20px;
-        font-weight: bold;
         text-align: center;
     }
     
@@ -261,7 +260,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # 🔹 Set your Excel file path here:
-file_path = r"C:\Users\Abdullakhan.patan\OneDrive - Mu Sigma Business Solutions Pvt. Ltd\Desktop\AProjects\Final project\attendance.xlsx"
+file_path = "attendance.xlsx"
 
 # Load dataset
 try:
